@@ -10,6 +10,11 @@
 //
 // Run with: node main.ts
 // Output: /output/entry.txt (one sentence + trailing newline)
+//
+// Revision note (worker session, 10 Dec 2026): header documentation added
+// after the first verification run — the entry sentence itself is unchanged
+// (159 characters, 25 words, verified byte-identical output before and
+// after). Gate: 1-180 characters and max 25 words, one sentence.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
